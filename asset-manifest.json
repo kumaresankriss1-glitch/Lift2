@@ -1,0 +1,30 @@
+{
+  "files": {
+    "main.css": "./static/css/main.bef31ba2.css",
+    "main.js": "./static/js/main.2a25183e.js",
+    "static/js/453.16f9e80e.chunk.js": "./static/js/453.16f9e80e.chunk.js",
+    "static/media/National_Lift_Brochure.pdf": "./static/media/National_Lift_Brochure.7e97b32f57f99e798aff.pdf",
+    "static/media/remixicon.svg?t=1708865856766": "./static/media/remixicon.7735fab8dbf8ff78afe9.svg",
+    "static/media/remixicon.eot?t=1708865856766": "./static/media/remixicon.8542c1bb279bcd77063a.eot",
+    "static/media/remixicon.ttf?t=1708865856766": "./static/media/remixicon.4c942de19d980993f612.ttf",
+    "static/media/lift1.png": "./static/media/lift1.adc8c7fd2eee58e1f5fc.png",
+    "static/media/remixicon.woff?t=1708865856766": "./static/media/remixicon.28ceff39ee3e17dc99db.woff",
+    "static/media/remixicon.woff2?t=1708865856766": "./static/media/remixicon.39f4def56d0e8712909a.woff2",
+    "static/media/hero-section.webp": "./static/media/hero-section.7538cc812aaafe97c6a4.webp",
+    "static/media/gold-elevator-cabin.jpg": "./static/media/gold-elevator-cabin.0b4100f0cd6c831f4a9b.jpg",
+    "static/media/person1.webp": "./static/media/person1.5431c99d231e609ab34d.webp",
+    "static/media/Abstract_design_left.png": "./static/media/Abstract_design_left.d8e375f5f0ef2f40afe0.png",
+    "static/media/about-Container.webp": "./static/media/about-Container.bba4e4592010418e4d5c.webp",
+    "static/media/Abstract_design_right.png": "./static/media/Abstract_design_right.ec015901727c2c261dce.png",
+    "static/media/MS-COATED.webp": "./static/media/MS-COATED.23c15cce8b35175695f7.webp",
+    "index.html": "./index.html",
+    "static/media/star-design.webp": "./static/media/star-design.57f531abc988d77df927.webp",
+    "main.bef31ba2.css.map": "./static/css/main.bef31ba2.css.map",
+    "main.2a25183e.js.map": "./static/js/main.2a25183e.js.map",
+    "453.16f9e80e.chunk.js.map": "./static/js/453.16f9e80e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bef31ba2.css",
+    "static/js/main.2a25183e.js"
+  ]
+}
